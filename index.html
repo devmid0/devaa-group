@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DevA&A Group — استوديو هندسة برمجيات وحلول ذكاء اصطناعي: تطبيقات SaaS، لوحات تحكم تنفيذية، PWA للموبايل، وأتمتة ذكية. احجز استشارتك الآن.">
+  <meta name="theme-color" content="#050608">
+  <title>DevA&amp;A Group — Architectural Software &amp; AI Studio</title>
+  <link rel="icon" href="assets/logo.webp?v=3" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <!-- Scroll progress beam -->
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Architectural backdrop & glows -->
+  <div class="grid-backdrop" aria-hidden="true"></div>
+  <div class="ambient ambient--emerald" aria-hidden="true"></div>
+  <div class="ambient ambient--sky" aria-hidden="true"></div>
+  <div class="ambient ambient--champagne" aria-hidden="true"></div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="DevA&A Home">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo.webp?v=3" alt="DevA&A Logo" class="brand-logo" width="40" height="40">
+        </span>
+        <div class="brand-text">
+          <span class="brand-title">DevA&amp;A</span>
+          <span class="brand-sub" data-i18n="brandSub">GROUP</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#services" data-i18n="navServices">خدماتنا</a>
+        <a href="#portfolio" data-i18n="navPortfolio">أعمالنا</a>
+        <a href="#estimator" data-i18n="navEstimator">حاسبة المشروع</a>
+        <a href="#pricing" data-i18n="navPricing">الباقات</a>
+        <a href="#faq" data-i18n="navFaq">الأسئلة</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="myBookingsBtn" aria-label="حجوزاتي">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span data-i18n="myBookings">حجوزاتي</span>
+          <span class="count-pill tabular" id="myBookingsCount">0</span>
+        </button>
+
+        <button type="button" class="btn btn-outline btn-sm lang-pill" id="langToggleBtn" aria-label="تبديل اللغة">EN</button>
+
+        <a href="#booking" class="btn btn-primary btn-sm desktop-cta">
+          <span data-i18n="navBook">احجز استشارة</span>
+        </a>
+
+        <button type="button" class="icon-btn mobile-only" id="mobileNavBtn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Monumental Hero with Constellation Canvas + Interactive 3-Mode Cockpit -->
+    <section class="hero">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <div class="hero-eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono-tag">DEVA&amp;A GROUP // STUDIO</span>
+            <span class="eyebrow-sep" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">متاحون لاستقبال مشاريع جديدة</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="heroTitlePart1">نبني لك أنظمة ومواقع</span>
+            <span class="shimmer-word" data-i18n="heroTitleAccent">تُبهر، تبيع، وتدير بذكاء</span>
+          </h1>
+
+          <p class="hero-desc" data-i18n="heroDesc">وكالة هندسة برمجيات وحلول ذكاء اصطناعي بمستوى استوديوهات عالمية — تطبيقات ويب وSaaS، لوحات تحكم تنفيذية، PWA للموبايل، ووكلاء AI تشتغل بدقة عالية من مصر للعالم.</p>
+
+          <div class="hero-ctas">
+            <a href="#booking" class="btn btn-primary btn-lg btn-glow">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span data-i18n="heroCtaPrimary">احجز استشارة مجانية</span>
+            </a>
+            <a href="#estimator" class="btn btn-outline btn-lg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="12" y2="14"/></svg>
+              <span data-i18n="heroCtaSecondary">احسب تكلفة مشروعك</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong class="tabular">99<span class="stat-unit">/100</span></strong>
+              <span data-i18n="stat1">أداء وسرعة تحميل</span>
+            </div>
+            <div class="stat-item">
+              <strong class="tabular">100<span class="stat-unit">%</span></strong>
+              <span data-i18n="stat2">ملكية كاملة للكود</span>
+            </div>
+            <div class="stat-item">
+              <strong class="tabular">4<span class="stat-unit">×</span></strong>
+              <span data-i18n="stat3">بوابات جودة وأمان</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3-Mode Live Blueprint Cockpit -->
+        <div class="hero-visual" data-reveal>
+          <div class="cockpit-halo" aria-hidden="true"></div>
+          <div class="command-card spotlight-card" id="heroCockpit">
+            <div class="command-head">
+              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="command-label mono-tag">DEVAA // LIVE BLUEPRINT</span>
+              <span class="status-badge status-badge--green">● LIVE</span>
+            </div>
+
+            <div class="cockpit-tabs" role="tablist" aria-label="أنماط الأنظمة الحية">
+              <button type="button" class="cockpit-tab is-active" data-cockpit="finance" role="tab" aria-selected="true" data-i18n="tabFinance">مالية وBI</button>
+              <button type="button" class="cockpit-tab" data-cockpit="ai" role="tab" aria-selected="false" data-i18n="tabAi">وكلاء AI</button>
+              <button type="button" class="cockpit-tab" data-cockpit="saas" role="tab" aria-selected="false" data-i18n="tabSaas">منصة SaaS</button>
+            </div>
+
+            <div class="command-metrics">
+              <div class="mini-kpi">
+                <span class="mini-kpi-label" id="cockpitMetric1Label">صافي الكفاءة المالية</span>
+                <strong class="mini-kpi-val tabular" id="cockpitMetric1">+45.8%</strong>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-label" id="cockpitMetric2Label">حالة الأمان</span>
+                <strong class="mini-kpi-val mini-kpi-val--emerald" id="cockpitMetric2">RLS LOCKED</strong>
+              </div>
+            </div>
+
+            <div class="cockpit-chart" id="cockpitChart" aria-hidden="true"></div>
+
+            <div class="pipeline-list" id="cockpitPipeline"></div>
+
+            <div class="command-foot">
+              <span class="foot-owner" data-i18n="mockFoot">بإشراف مباشر من أحمد الألفي</span>
+              <button type="button" class="cockpit-cta" id="cockpitBookBtn">
+                <span data-i18n="cockpitCta">اطلب نظاماً مشابهاً</span>
+                <span class="arrow" aria-hidden="true">←</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seamless Infinite Capabilities Marquee -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>SUPABASE RLS</span><i class="mq-dot"></i>
+          <span>ZERO-BLOAT ENGINE</span><i class="mq-dot"></i>
+          <span>99 LIGHTHOUSE</span><i class="mq-dot"></i>
+          <span>MOBILE PWA</span><i class="mq-dot"></i>
+          <span>AI MULTI-AGENT</span><i class="mq-dot"></i>
+          <span>BILINGUAL RTL / LTR</span><i class="mq-dot"></i>
+          <span>SECURITY AUDITED</span><i class="mq-dot"></i>
+          <span>NODE.JS &amp; POSTGRES</span><i class="mq-dot"></i>
+        </div>
+        <div class="marquee-group">
+          <span>SUPABASE RLS</span><i class="mq-dot"></i>
+          <span>ZERO-BLOAT ENGINE</span><i class="mq-dot"></i>
+          <span>99 LIGHTHOUSE</span><i class="mq-dot"></i>
+          <span>MOBILE PWA</span><i class="mq-dot"></i>
+          <span>AI MULTI-AGENT</span><i class="mq-dot"></i>
+          <span>BILINGUAL RTL / LTR</span><i class="mq-dot"></i>
+          <span>SECURITY AUDITED</span><i class="mq-dot"></i>
+          <span>NODE.JS &amp; POSTGRES</span><i class="mq-dot"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Asymmetric 12-Column Luxury Bento Grid (#services) -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker" data-i18n="servicesKicker">القدرات والخدمات</span>
+          <h2 class="section-title" data-i18n="servicesTitle">هندسة رقمية مصممة لتسبق المنافسين بسنين</h2>
+          <p class="section-desc" data-i18n="servicesDesc">كل منتج نخرجه بيجمع بين التصميم السينمائي، السرعة الفائقة، والحماية الحقيقية على مستوى قاعدة البيانات.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: SaaS (7 cols) -->
+          <article class="bento-card bento-span-7 spotlight-card" data-reveal>
+            <div class="bento-top">
+              <div class="feature-icon feature-icon--emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              </div>
+              <span class="bento-badge mono-tag">POSTGRES + AUTH</span>
+            </div>
+            <h3 data-i18n="srv1Title">تطبيقات ويب وSaaS</h3>
+            <p data-i18n="srv1Desc">منصات متكاملة بحسابات مستخدمين، صلاحيات متعددة، وقواعد بيانات سحابية مؤمّنة بـ Supabase وNode.js.</p>
+
+            <div class="bento-visual rls-visual" aria-hidden="true">
+              <div class="rls-bar">
+                <span class="rls-shield"></span>
+                <code class="mono-code">CREATE POLICY "tenant_own" USING (auth.uid() = user_id);</code>
+                <span class="rls-status">ACTIVE</span>
+              </div>
+              <div class="rls-pills">
+                <span>JWT Rotation</span>
+                <span>Role Guards</span>
+                <span>Zero Leak</span>
+                <span>Realtime Sync</span>
+              </div>
+            </div>
+
+            <button type="button" class="card-link" data-book-service="saas">
+              <span data-i18n="bookThis">احجز هذه الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+
+          <!-- Card 2: AI Agents (5 cols) -->
+          <article class="bento-card bento-span-5 spotlight-card" data-reveal>
+            <div class="bento-top">
+              <div class="feature-icon feature-icon--violet">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
+              <span class="bento-badge mono-tag">MULTI-AGENT</span>
+            </div>
+            <h3 data-i18n="srv3Title">أتمتة ووكلاء ذكاء اصطناعي</h3>
+            <p data-i18n="srv3Desc">دمج وكلاء AI ذكية لتقليل الشغل اليدوي، خدمة العملاء، وتوليد المحتوى والتقارير تلقائياً.</p>
+
+            <div class="bento-visual ai-graph" aria-hidden="true">
+              <svg viewBox="0 0 320 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M40 48 L120 22 L205 48 L280 26" stroke="url(#aiLine1)" stroke-width="1.8" stroke-dasharray="4 4"/>
+                <path d="M40 48 L120 74 L205 48 L280 70" stroke="url(#aiLine2)" stroke-width="1.8" stroke-dasharray="4 4"/>
+                <circle cx="40" cy="48" r="11" fill="#151923" stroke="#A78BFA" stroke-width="2"/>
+                <circle cx="40" cy="48" r="4" fill="#A78BFA" class="svg-pulse"/>
+                <circle cx="120" cy="22" r="9" fill="#151923" stroke="#38BDF8" stroke-width="2"/>
+                <circle cx="120" cy="74" r="9" fill="#151923" stroke="#10B981" stroke-width="2"/>
+                <circle cx="205" cy="48" r="12" fill="#151923" stroke="#10B981" stroke-width="2"/>
+                <circle cx="205" cy="48" r="4.5" fill="#10B981" class="svg-pulse"/>
+                <circle cx="280" cy="26" r="8" fill="#151923" stroke="#F59E0B" stroke-width="2"/>
+                <circle cx="280" cy="70" r="8" fill="#151923" stroke="#38BDF8" stroke-width="2"/>
+                <defs>
+                  <linearGradient id="aiLine1" x1="40" y1="48" x2="280" y2="26"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+                  <linearGradient id="aiLine2" x1="40" y1="48" x2="280" y2="70"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <button type="button" class="card-link" data-book-service="ai">
+              <span data-i18n="bookThis">احجز هذه الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+
+          <!-- Card 3: Executive Dashboards (5 cols) -->
+          <article class="bento-card bento-span-5 spotlight-card" data-reveal>
+            <div class="bento-top">
+              <div class="feature-icon feature-icon--sky">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              </div>
+              <span class="bento-badge mono-tag">LIVE BI</span>
+            </div>
+            <h3 data-i18n="srv2Title">لوحات تحكم تنفيذية</h3>
+            <p data-i18n="srv2Desc">Dashboards دقيقة لإدارة المبيعات، المصروفات، المخزون، والتقارير الحية بتصدير Excel وCSV.</p>
+
+            <div class="bento-visual bi-visual" aria-hidden="true">
+              <div class="bi-head">
+                <span class="mono-tag">REVENUE VELOCITY</span>
+                <strong class="tabular">+38.4%</strong>
+              </div>
+              <svg viewBox="0 0 260 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 54 C30 50, 48 34, 80 38 C110 42, 132 16, 168 20 C198 24, 224 8, 260 6 L260 66 L0 66 Z" fill="url(#biGrad)"/>
+                <path d="M0 54 C30 50, 48 34, 80 38 C110 42, 132 16, 168 20 C198 24, 224 8, 260 6" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="256" cy="7" r="4" fill="#38BDF8"/>
+                <defs>
+                  <linearGradient id="biGrad" x1="0" y1="6" x2="0" y2="66" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="rgba(56,189,248,0.34)"/>
+                    <stop offset="1" stop-color="rgba(56,189,248,0)"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <button type="button" class="card-link" data-book-service="dashboard">
+              <span data-i18n="bookThis">احجز هذه الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+
+          <!-- Card 4: Mobile PWA (7 cols) -->
+          <article class="bento-card bento-span-7 spotlight-card" data-reveal>
+            <div class="bento-split">
+              <div class="bento-split-copy">
+                <div class="bento-top">
+                  <div class="feature-icon feature-icon--rose">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                  </div>
+                  <span class="bento-badge mono-tag">OFFLINE PWA</span>
+                </div>
+                <h3 data-i18n="srv5Title">تطبيقات موبايل PWA</h3>
+                <p data-i18n="srv5Desc">تطبيق واحد يشتغل أوفلاين وأونلاين ويتثبت على Android وiPhone وسطح المكتب بدون تعقيد المتاجر.</p>
+                <button type="button" class="card-link" data-book-service="pwa">
+                  <span data-i18n="bookThis">احجز هذه الخدمة</span>
+                  <span class="arrow" aria-hidden="true">←</span>
+                </button>
+              </div>
+
+              <div class="mini-phone" aria-hidden="true">
+                <div class="mini-phone-notch"></div>
+                <div class="mini-phone-screen">
+                  <div class="phone-badge">✓ Installed App</div>
+                  <div class="phone-card-lg">
+                    <small>SYNCED</small>
+                    <strong class="tabular">91,050 EGP</strong>
+                  </div>
+                  <div class="phone-bars">
+                    <span style="height:45%"></span>
+                    <span style="height:75%"></span>
+                    <span style="height:58%"></span>
+                    <span style="height:92%"></span>
+                    <span style="height:68%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Flagship Websites (6 cols) -->
+          <article class="bento-card bento-span-6 spotlight-card" data-reveal>
+            <div class="bento-top">
+              <div class="feature-icon feature-icon--amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <span class="bento-badge mono-tag">HIGH CONVERSION</span>
+            </div>
+            <h3 data-i18n="srv4Title">مواقع شركات وصفحات هبوط</h3>
+            <p data-i18n="srv4Desc">تصميمات فخمة ثنائية اللغة (عربي/إنجليزي) موجهة لتحويل الزوار إلى عملاء وحجوزات فعلية.</p>
+            <div class="rls-pills">
+              <span>RTL / LTR Native</span>
+              <span>SEO Ready</span>
+              <span>WhatsApp Booking</span>
+            </div>
+            <button type="button" class="card-link" data-book-service="landing">
+              <span data-i18n="bookThis">احجز هذه الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+
+          <!-- Card 6: Security & Perf Audit (6 cols) -->
+          <article class="bento-card bento-span-6 spotlight-card" data-reveal>
+            <div class="bento-top">
+              <div class="feature-icon feature-icon--teal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+              </div>
+              <span class="bento-badge mono-tag">REALITY GATE</span>
+            </div>
+            <h3 data-i18n="srv6Title">تدقيق أمني ورفع الأداء</h3>
+            <p data-i18n="srv6Desc">مراجعة شاملة للكود، حماية قواعد البيانات والـ RLS، وإصلاح مشاكل السرعة والتوافق.</p>
+            <div class="rls-pills">
+              <span>XSS &amp; CSRF Safe</span>
+              <span>Automated Tests</span>
+              <span>Core Web Vitals</span>
+            </div>
+            <button type="button" class="card-link" data-book-service="audit">
+              <span data-i18n="bookThis">احجز هذه الخدمة</span>
+              <span class="arrow" aria-hidden="true">←</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio with Bespoke SVG UI Artworks -->
+    <section class="section section--alt" id="portfolio">
+      <div class="container">
+        <div class="section-head section-head--row" data-reveal>
+          <div>
+            <span class="section-kicker" data-i18n="portKicker">معرض الأعمال</span>
+            <h2 class="section-title" data-i18n="portTitle">مشاريع حقيقية مبنية بعقلية منتج عالمي</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="تصفية المشاريع">
+            <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="fltAll">الكل</button>
+            <button type="button" class="filter-btn" data-filter="finance" data-i18n="fltFinance">مالية وداشبورد</button>
+            <button type="button" class="filter-btn" data-filter="ai" data-i18n="fltAi">ذكاء اصطناعي</button>
+            <button type="button" class="filter-btn" data-filter="web" data-i18n="fltWeb">ويب وحجوزات</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Rendered by app.js with bespoke inline SVG mockups -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker" data-i18n="procKicker">كيف نعمل</span>
+          <h2 class="section-title" data-i18n="procTitle">4 مراحل واضحة من أول مكالمة لحد الإطلاق</h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step spotlight-card" data-reveal>
+            <span class="step-num tabular">01</span>
+            <h3 data-i18n="proc1Title">التخطيط المعماري</h3>
+            <p data-i18n="proc1Desc">نفهم هدفك التجاري، نحدد المميزات وجدول التسليم بدقة، ونجهز خريطة النظام الكاملة قبل كتابة الكود.</p>
+          </article>
+          <article class="process-step spotlight-card" data-reveal>
+            <span class="step-num tabular">02</span>
+            <h3 data-i18n="proc2Title">تصميم UI/UX فخم</h3>
+            <p data-i18n="proc2Desc">واجهة مخصصة تعكس هوية مشروعك بأعلى تباين وسهولة استخدام على الموبايل والكمبيوتر.</p>
+          </article>
+          <article class="process-step spotlight-card" data-reveal>
+            <span class="step-num tabular">03</span>
+            <h3 data-i18n="proc3Title">التطوير والاختبارات</h3>
+            <p data-i18n="proc3Desc">كتابة كود نظيف وآمن مع اختبارات آلية وتكامل حقيقي مع قواعد البيانات وواجهات الـ API.</p>
+          </article>
+          <article class="process-step spotlight-card" data-reveal>
+            <span class="step-num tabular">04</span>
+            <h3 data-i18n="proc4Title">التدقيق الأمني والتسليم</h3>
+            <p data-i18n="proc4Desc">مراجعة جودة شاملة ومعاينة حية، ثم رفع المشروع وتسليمه جاهزاً مع دليل تشغيل ودعم فني.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 10-Second Scope & Budget Estimator -->
+    <section class="section section--alt" id="estimator">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker" data-i18n="estKicker">حاسبة المشروع الذكية</span>
+          <h2 class="section-title" data-i18n="estTitle">احسب تكلفة ووقت مشروعك في 10 ثوانٍ</h2>
+          <p class="section-desc" data-i18n="estDesc">اختر نوع النظام والإضافات المطلوبة، وسيظهر لك التقدير الفوري مع إمكانية اعتماده مباشرة في نموذج الحجز.</p>
+        </div>
+
+        <div class="estimator-shell spotlight-card" data-reveal>
+          <div class="estimator-controls">
+            <div class="est-group">
+              <div class="est-label" data-i18n="estTypeLbl">1. نوع المشروع الأساسي</div>
+              <div class="est-chips-grid">
+                <button type="button" class="est-chip est-type-btn" data-est-type="landing" data-i18n="estLanding">موقع تعريفي / Landing</button>
+                <button type="button" class="est-chip est-type-btn is-active" data-est-type="dashboard" data-i18n="estDashboard">لوحة تحكم / Dashboard</button>
+                <button type="button" class="est-chip est-type-btn" data-est-type="saas" data-i18n="estSaas">منصة SaaS كاملة</button>
+                <button type="button" class="est-chip est-type-btn" data-est-type="ai" data-i18n="estAi">نظام AI وأتمتة</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <div class="est-label" data-i18n="estAddonsLbl">2. إضافات ذكية (اختياري)</div>
+              <div class="est-chips-grid">
+                <button type="button" class="est-chip est-addon-btn is-active" data-est-addon="supabase" data-i18n="addonSupabase">قاعدة بيانات Supabase + Auth</button>
+                <button type="button" class="est-chip est-addon-btn" data-est-addon="bilingual" data-i18n="addonBilingual">نسختان (عربي + إنجليزي)</button>
+                <button type="button" class="est-chip est-addon-btn" data-est-addon="pwa" data-i18n="addonPwa">تطبيق موبايل PWA أوفلاين</button>
+                <button type="button" class="est-chip est-addon-btn" data-est-addon="ai" data-i18n="addonAi">دمج مساعد ذكاء اصطناعي</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="estimator-result">
+            <span class="mono-tag est-result-kicker">ESTIMATED INVEST</span>
+            <div class="est-price tabular" id="estPriceOutput">6,000 – 8,000 ج.م</div>
+            <div class="est-time">
+              <span data-i18n="estTimeLbl">المدة المتوقعة:</span>
+              <strong id="estTimeOutput" class="tabular">8 – 14 يوم</strong>
+            </div>
+            <p class="est-summary" id="estSummaryOutput">لوحة تحكم / Dashboard + قاعدة بيانات Supabase + Auth</p>
+            <button type="button" class="btn btn-primary btn-lg btn-block btn-glow" id="applyEstimateBtn">
+              <span data-i18n="applyEstimate">اعتماد التقدير والانتقال للحجز ↓</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker" data-i18n="priceKicker">الباقات التقديرية</span>
+          <h2 class="section-title" data-i18n="priceTitle">اختر نقطة البداية المناسبة لمشروعك</h2>
+          <p class="section-desc" data-i18n="priceDesc">أسعار مرنة وواضحة — السعر النهائي يتحدد في جلسة الاستشارة المجانية حسب حجم المتطلبات.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card spotlight-card" data-reveal>
+            <div class="price-head">
+              <h3 data-i18n="pkg1Name">باقة الانطلاقة</h3>
+              <p data-i18n="pkg1Sub">لصفحات الهبوط والمواقع التعريفية السريعة</p>
+            </div>
+            <div class="price-amount tabular" data-i18n="pkg1Price">2,500 ج.م</div>
+            <ul class="price-features">
+              <li data-i18n="pkg1F1">موقع تعريفي فخم متجاوب (RTL/LTR)</li>
+              <li data-i18n="pkg1F2">نموذج حجز أو تواصل مربوط بواتساب</li>
+              <li data-i18n="pkg1F3">تهيئة SEO وسرعة تحميل عالية</li>
+              <li data-i18n="pkg1F4">نشر مجاني على GitHub Pages / Vercel</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-book-package="starter" data-i18n="choosePkg">احجز هذه الباقة</button>
+          </article>
+
+          <article class="price-card price-card--featured spotlight-card" data-reveal>
+            <span class="popular-badge" data-i18n="mostPopular">الأكثر طلباً</span>
+            <div class="price-head">
+              <h3 data-i18n="pkg2Name">باقة النمو والأعمال</h3>
+              <p data-i18n="pkg2Sub">لتطبيقات الويب ولوحات التحكم وقواعد البيانات</p>
+            </div>
+            <div class="price-amount tabular" data-i18n="pkg2Price">6,500 ج.م</div>
+            <ul class="price-features">
+              <li data-i18n="pkg2F1">لوحة تحكم كاملة أو تطبيق ويب + PWA</li>
+              <li data-i18n="pkg2F2">قاعدة بيانات سحابية + تسجيل دخول (Supabase)</li>
+              <li data-i18n="pkg2F3">تقارير تفاعلية وتصدير Excel / CSV</li>
+              <li data-i18n="pkg2F4">اختبارات آلية وتدقيق أمني شامل</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block btn-glow" data-book-package="growth" data-i18n="choosePkg">احجز هذه الباقة</button>
+          </article>
+
+          <article class="price-card spotlight-card" data-reveal>
+            <div class="price-head">
+              <h3 data-i18n="pkg3Name">باقة الأنظمة المخصصة</h3>
+              <p data-i18n="pkg3Sub">للشركات ومنتجات الـ SaaS ووكلاء الـ AI</p>
+            </div>
+            <div class="price-amount tabular" data-i18n="pkg3Price">حسب النطاق</div>
+            <ul class="price-features">
+              <li data-i18n="pkg3F1">تصميم معماري مخصص ومتعدد الصلاحيات</li>
+              <li data-i18n="pkg3F2">دمج وكلاء ذكاء اصطناعي وأتمتة APIs</li>
+              <li data-i18n="pkg3F3">بوابات دفع وإشعارات وتقارير تنفيذية</li>
+              <li data-i18n="pkg3F4">دعم فني وتطوير مستمر بعد الإطلاق</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-book-package="custom" data-i18n="chooseCustom">اطلب عرض سعر</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section section--alt" id="booking">
+      <div class="container">
+        <div class="booking-shell">
+          <div class="booking-info" data-reveal>
+            <span class="section-kicker" data-i18n="bookKicker">احجز موعدك الآن</span>
+            <h2 class="section-title" data-i18n="bookTitle">جاهز نبدأ مشروعك القادم؟</h2>
+            <p class="section-desc" data-i18n="bookDesc">اختر الخدمة والموعد المناسب ليك لجلسة استشارة سريعة (15–30 دقيقة)، وهنوصلك فوراً بخطة واضحة وتقدير وقت وتكلفة.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <small data-i18n="lblLocation">المقر وطريقة العمل</small>
+                  <strong id="displayLocation">مصر — عمل عن بُعد (Remote Worldwide)</strong>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                <div>
+                  <small data-i18n="lblHours">مواعيد الاستشارات</small>
+                  <strong id="displayHours">السبت – الخميس | 10:00 ص – 10:00 م</strong>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                <div>
+                  <small data-i18n="lblEmail">البريد الرسمي</small>
+                  <strong id="displayEmail" class="ltr-text">contact@devaa-group.com</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-card spotlight-card" data-reveal>
+            <form id="bookingForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="bookingName" data-i18n="fldName">الاسم بالكامل *</label>
+                  <input type="text" id="bookingName" name="name" required placeholder="مثال: أحمد محمد" autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="bookingPhone" data-i18n="fldPhone">رقم الهاتف / واتساب *</label>
+                  <input type="tel" id="bookingPhone" name="phone" required placeholder="01012345678" autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="bookingEmail" data-i18n="fldEmail">البريد الإلكتروني (اختياري)</label>
+                  <input type="email" id="bookingEmail" name="email" placeholder="name@example.com" autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label for="bookingService" data-i18n="fldService">نوع الخدمة *</label>
+                  <select id="bookingService" name="service" required>
+                    <option value="saas" data-i18n="srv1Title">تطبيقات ويب وSaaS</option>
+                    <option value="dashboard" data-i18n="srv2Title">لوحات تحكم تنفيذية</option>
+                    <option value="ai" data-i18n="srv3Title">أتمتة ووكلاء ذكاء اصطناعي</option>
+                    <option value="landing" data-i18n="srv4Title">مواقع شركات وصفحات هبوط</option>
+                    <option value="pwa" data-i18n="srv5Title">تطبيقات موبايل PWA</option>
+                    <option value="audit" data-i18n="srv6Title">تدقيق أمني ورفع الأداء</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="bookingPackage" data-i18n="fldPackage">الباقة / الميزانية التقديرية</label>
+                  <select id="bookingPackage" name="package">
+                    <option value="starter" data-i18n="optStarter">باقة الانطلاقة (~2,500 ج.م)</option>
+                    <option value="growth" selected data-i18n="optGrowth">باقة النمو والأعمال (~6,500 ج.م)</option>
+                    <option value="custom" data-i18n="optCustom">أنظمة مخصصة / SaaS (عرض سعر)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="bookingDate" data-i18n="fldDate">تاريخ الجلسة *</label>
+                  <input type="date" id="bookingDate" name="date" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label data-i18n="fldSlot">اختر التوقيت المناسب (بتوقيت القاهرة) *</label>
+                <input type="hidden" id="bookingSlot" name="slot" value="19:00">
+                <div class="slots-grid" id="slotsGrid" role="radiogroup" aria-label="المواعيد المتاحة">
+                  <button type="button" class="slot-btn" data-slot="11:00">11:00 ص</button>
+                  <button type="button" class="slot-btn" data-slot="13:00">01:00 م</button>
+                  <button type="button" class="slot-btn" data-slot="16:00">04:00 م</button>
+                  <button type="button" class="slot-btn is-selected" data-slot="19:00">07:00 م</button>
+                  <button type="button" class="slot-btn" data-slot="21:00">09:00 م</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingNotes" data-i18n="fldNotes">فكرة مشروعك أو التفاصيل</label>
+                <textarea id="bookingNotes" name="notes" rows="3" placeholder="احكي لنا باختصار عن فكرة المشروع، الهدف منه، وأي روابط مرجعية..."></textarea>
+              </div>
+
+              <div class="form-error hidden" id="bookingError" role="alert"></div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block btn-glow" id="bookingSubmitBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="submitBooking">تأكيد وحجز الاستشارة</span>
+              </button>
+            </form>
+
+            <!-- Confirmation View -->
+            <div class="booking-confirm hidden" id="bookingConfirmation">
+              <div class="confirm-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <h3 data-i18n="confirmTitle">تم تسجيل حجزك بنجاح!</h3>
+              <p class="confirm-sub" data-i18n="confirmSub">احتفظ بكود الحجز، واضغط الزر بالأسفل لإرسال التفاصيل مباشرة على واتساب لتأكيد الجلسة فوراً.</p>
+
+              <div class="ref-box">
+                <span data-i18n="confirmRefLbl">كود الحجز</span>
+                <strong id="confirmRefCode" class="ltr-text tabular">AA-2026-0000</strong>
+                <button type="button" class="btn btn-ghost btn-sm" id="confirmCopyBtn" data-i18n="copyCode">نسخ</button>
+              </div>
+
+              <div class="confirm-summary" id="confirmSummary"></div>
+
+              <div class="confirm-actions">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-block btn-glow" id="confirmWhatsappBtn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <span data-i18n="sendWhatsapp">إرسال الحجز على واتساب</span>
+                </a>
+                <button type="button" class="btn btn-outline btn-block" id="bookAnotherBtn" data-i18n="bookAnother">حجز موعد جديد</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker" data-i18n="faqKicker">الأسئلة الشائعة</span>
+          <h2 class="section-title" data-i18n="faqTitle">إجابات سريعة قبل ما تحجز</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <details class="faq-item" open>
+            <summary data-i18n="faq1Q">إيه اللي بتقدمه شركة DevA&amp;A Group بالضبط؟</summary>
+            <p data-i18n="faq1A">إحنا وكالة تطوير برمجيات وحلول ذكاء اصطناعي متخصصة في بناء المواقع الفخمة، تطبيقات الويب والـ SaaS، لوحات التحكم المالية والإدارية، وتطبيقات الموبايل PWA مع تدقيق أمني كامل.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">مكان الشركة فين وهل بتخدموا عملاء برّه مصر؟</summary>
+            <p data-i18n="faq2A">مقر التشغيل عن بُعد (Remote) من مصر، وبنشتغل مع عملاء في مصر والخليج وأوروبا عبر اجتماعات أونلاين واضحة وتحديثات مباشرة طول فترة المشروع.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">المشروع بياخد وقت قد إيه؟</summary>
+            <p data-i18n="faq3A">صفحة الهبوط التعريفية من 4 لـ 7 أيام، ولوحات التحكم وتطبيقات الويب المتوسطة من أسبوعين لـ 4 أسابيع حسب حجم المتطلبات، وبنسلم نسخة تجريبية أول بأول.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">هل الكود وقاعدة البيانات بيبقوا ملكي بالكامل؟</summary>
+            <p data-i18n="faq4A">أيوة 100%. بنسلمك الكود المصدري كامل على GitHub وحساب الاستضافة وقاعدة البيانات باسمك بالكامل بدون أي احتكار.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Monumental Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-watermark" aria-hidden="true">DevA&amp;A</div>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.webp?v=3" alt="DevA&A Logo" class="brand-logo" width="36" height="36">
+          <div>
+            <strong>DevA&amp;A Group</strong>
+            <p data-i18n="footerTag">بإدارة : أحمد الألفي — هندسة برمجيات وحلول ذكاء اصطناعي.</p>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#services" data-i18n="navServices">خدماتنا</a>
+          <a href="#portfolio" data-i18n="navPortfolio">أعمالنا</a>
+          <a href="#estimator" data-i18n="navEstimator">حاسبة المشروع</a>
+          <a href="#pricing" data-i18n="navPricing">الباقات</a>
+          <a href="#booking" data-i18n="navBook">احجز استشارة</a>
+        </div>
+
+        <div class="footer-copy">
+          © <span id="footerYear">2026</span> DevA&amp;A Group. <span data-i18n="rights">جميع الحقوق محفوظة.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Preview Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+    <div class="modal-backdrop" data-close-modal="projectModal"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="projectModalTitle"></h3>
+        <button type="button" class="icon-btn" data-close-modal="projectModal" aria-label="إغلاق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="projectModalBody" class="modal-body"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline" data-close-modal="projectModal" data-i18n="close">إغلاق</button>
+        <button type="button" class="btn btn-primary" id="modalBookSimilarBtn" data-i18n="bookSimilar">احجز مشروعاً مشابهاً</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Bookings Modal -->
+  <div class="modal" id="bookingsModal" role="dialog" aria-modal="true" aria-labelledby="bookingsModalTitle">
+    <div class="modal-backdrop" data-close-modal="bookingsModal"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="bookingsModalTitle" data-i18n="savedBookingsTitle">سجل الحجوزات المحفوظة</h3>
+        <button type="button" class="icon-btn" data-close-modal="bookingsModal" aria-label="إغلاق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="bookingsModalBody" class="modal-body"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline" id="exportBookingsBtn" data-i18n="exportJson">تصدير JSON</button>
+        <button type="button" class="btn btn-primary" data-close-modal="bookingsModal" data-i18n="close">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="config.js?v=5" defer></script>
+  <script src="app.js?v=7" defer></script>
+</body>
+</html>
